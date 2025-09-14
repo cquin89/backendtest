@@ -1,0 +1,19 @@
+{
+  "name": "chollometro-backend",
+  "version": "1.0.0",
+  "description": "Backend para plataforma de ofertas tipo Chollometro con KeystoneJS",
+  "private": true,
+  "scripts": {
+    "dev": "keystone dev",
+    "start": "keystone start",
+    "build": "keystone build",
+    "seed": "tsx seed.ts"
+  },
+  "dependencies": {
+    "@keystone-6/auth": "^8.0.0",
+    "@keystone-6/core": "^6.0.0",
+    "@keystone-6/fields-document": "^9.0.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.5.0"
+  }
+}
